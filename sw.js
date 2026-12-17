@@ -1,6 +1,6 @@
 const ROOT=self.registration.scope
 const PREFIX='tempo-offline-'+new URL(ROOT).pathname+'-'
-const CACHE=PREFIX+'a7e6df1b68a8218c'
+const CACHE=PREFIX+'4886c480ec8b2d13'
 const shell=new URL('index.html',ROOT).href
 const urls=['index.html','manifest.webmanifest','tempo.png','tempo-192.png','touch.png'].map(x=>new URL(x,ROOT).href)
 async function fill(){
